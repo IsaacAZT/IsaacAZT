@@ -72,6 +72,22 @@
 </a>
 
 ---
+### 💡 inspiraciones & referentes
+
+<p align="left">
+  <a href="https://www.youtube.com/@Retro-http" target="_blank">
+    <img src="https://img.shields.io/badge/Retro_HTTP-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://www.youtube.com/@mouredev" target="_blank">
+    <img src="https://img.shields.io/badge/MoureDev-000000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://www.youtube.com/@midudev" target="_blank">
+    <img src="https://img.shields.io/badge/midudev-F7DF1E?style=for-the-badge&logo=youtube&logoColor=black"/>
+  </a>
+  <a href="https://www.youtube.com/@TecnoCroquis" target="_blank">
+    <img src="https://img.shields.io/badge/TecnoCroquis-0A66C2?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+</p>
 
 ### 🔗 find me
 
