@@ -22,8 +22,6 @@
 - › currently studying **TSU in Mechatronics** 
 - › next step: **Software Engineering** 
 - › learning web dev via **freeCodeCamp**
-- › building a personal **AI voice assistant** in Python
-- › **RPG game** in C# .NET 8 — Windows Forms
 - › fun fact: ¡Nunca paro de aprender!
 
 </td>
